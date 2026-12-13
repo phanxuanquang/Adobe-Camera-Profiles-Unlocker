@@ -66,6 +66,6 @@ Bug reports, ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIB
 
 ## Support me
 
-<a href="https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker/blob/master/site/assets/img/qr-vietcombank.png" target="_blank">
+<a href="https://phanxuanquang.github.io/Adobe-Camera-Profiles-Unlocker/assets/img/qr-vietcombank.png" target="_blank">
   <img src="https://i.imgur.com/IUK9CFo.png" height=96 alt="Vietcombank QR code" />
 </a>
