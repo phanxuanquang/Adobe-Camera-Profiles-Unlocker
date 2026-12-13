@@ -1,13 +1,13 @@
 # © 2024 Phan Xuan Quang / Adobe Camera Profiles Unlocker
 
-A Windows app that copies camera profiles (camera-matching color profiles such as Fujifilm *Classic Chrome* or Canon *Portrait*) from one camera model to another, so Adobe Camera Raw, Lightroom Classic and Photoshop show them for **your** camera.
+A Windows app that copies camera profiles from one camera model to another, so Adobe Camera Raw and Lightroom show them for **your** camera model.
 
 ![Pick camera profiles from other brands and install them for your camera](site/assets/img/unlock.png)
 
 ## Features
 - Pick your camera once. The app remembers it.
 - Browse camera profiles by brand, or search across all brands.
-- Choose which model to copy from ("Copied from"). The model with the most camera profiles is picked by default.
+- Choose which model to copy from. The model with the most camera profiles is picked by default.
 - Install many camera profiles at once, with Cancel and Undo.
 - See and remove what you installed, per camera. Removing also has Undo.
 - No install and no admin rights needed. Adobe's original files are never changed.
